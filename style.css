@@ -38,13 +38,16 @@ h3 { font-size: 1.24rem; letter-spacing: -.022em; margin-bottom: 10px; }
 .feature-grid, .downloads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 article { background: white; border: 1px solid var(--line); padding: 24px; border-radius: 24px; }
 article p, .section-description, .demo, .footer p { color: var(--muted); line-height: 1.55; }
-.gallery { display: grid; grid-template-columns: 1.6fr 1fr; gap: 16px; }
+.platform + .platform { margin-top: 40px; }
+.platform h3 { font-size: 1.65rem; }
+.platform-description { color: var(--muted); line-height: 1.55; margin-bottom: 16px; }
+.gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .gallery figure { display: flex; flex-direction: column; border-radius: 26px; padding: 18px; background: #e8f2eb; }
 .gallery figure a { display: grid; place-items: center; flex: 1; }
 .gallery img { display: block; max-width: 100%; height: auto; max-height: 420px; width: auto; border-radius: 12px; box-shadow: 0 6px 20px #17372822; }
 .gallery figcaption { margin-top: 14px; font-size: .95rem; color: var(--muted); }
 .demo { margin-top: 13px; font-size: .9rem; }
-.downloads { grid-template-columns: repeat(4, 1fr); margin-top: 24px; }
+.downloads { grid-template-columns: repeat(2, 1fr); margin-top: 24px; }
 .downloads article { display: flex; flex-direction: column; align-items: flex-start; }
 .version { font-size: .875rem; padding-top: 9px; margin-bottom: 18px; }
 .downloads .button { margin-top: auto; }
@@ -56,14 +59,16 @@ article p, .section-description, .demo, .footer p { color: var(--muted); line-he
 @media (max-width: 880px) {
   .hero { grid-template-columns: 1fr; gap: 34px; padding-block: 50px; }
   .art { min-height: 0; }
-  .downloads { grid-template-columns: repeat(2, 1fr); }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 570px) {
   .wrap { width: calc(100% - 32px); }
   .nav { min-height: 62px; }
   .navlinks { display: none; }
   .section { padding-block: 44px; }
-  .feature-grid, .downloads, .gallery { grid-template-columns: 1fr; }
+  .feature-grid, .downloads { grid-template-columns: 1fr; }
+  .gallery { gap: 10px; }
+  .gallery figure { padding: 9px; border-radius: 16px; }
   .gallery img { max-height: 390px; }
   .art { border-radius: 24px; }
   .phone { border-width: 3px; border-radius: 10px; }
